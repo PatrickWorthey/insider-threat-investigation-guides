@@ -1,1 +1,1 @@
-# insider-threat-investigation-guides-
+# insider-threat-investigation-guides
